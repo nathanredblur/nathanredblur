@@ -1,6 +1,6 @@
 <svg width="467" height="195" viewBox="0 0 467 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
   <title id="titleId">Most Used Languages</title>
-  <desc id="descId">TypeScript 55.81%, JavaScript 19.14%, HTML 12.43%, Astro 5.69%, Shell 4.62%, CSS 2.31%</desc>
+  <desc id="descId">TypeScript 69.20%, JavaScript 13.40%, HTML 8.66%, Astro 3.94%, Shell 3.20%, CSS 1.60%</desc>
   <style>
     .header { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #a78bfa; }
     .stat { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #cbd5e1; }
@@ -10,31 +10,31 @@
   <rect width="467" height="195" rx="16" fill="#0b0d12"/>
   <text x="25" y="35" class="header">Most Used Languages</text>
   <mask id="bar"><rect width="417" height="8" rx="4" fill="white"/></mask>
-  <g transform="translate(25, 60)" mask="url(#bar)"><rect x="0.00" width="232.73" height="8" fill="#3178c6"/><rect x="232.73" width="79.80" height="8" fill="#f1e05a"/><rect x="312.53" width="51.83" height="8" fill="#e34c26"/><rect x="364.35" width="23.74" height="8" fill="#ff5a03"/><rect x="388.09" width="19.27" height="8" fill="#89e051"/><rect x="407.36" width="9.64" height="8" fill="#663399"/></g>
+  <g transform="translate(25, 60)" mask="url(#bar)"><rect x="0.00" width="288.57" height="8" fill="#3178c6"/><rect x="288.57" width="55.88" height="8" fill="#f1e05a"/><rect x="344.45" width="36.11" height="8" fill="#e34c26"/><rect x="380.56" width="16.43" height="8" fill="#ff5a03"/><rect x="396.99" width="13.34" height="8" fill="#89e051"/><rect x="410.33" width="6.67" height="8" fill="#663399"/></g>
   <g transform="translate(25, 105)">
     <g transform="translate(0, 0)">
       <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
-      <text x="16" class="lang">TypeScript 55.81%</text>
+      <text x="16" class="lang">TypeScript 69.20%</text>
     </g>
     <g transform="translate(210, 0)">
       <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
-      <text x="16" class="lang">JavaScript 19.14%</text>
+      <text x="16" class="lang">JavaScript 13.40%</text>
     </g>
     <g transform="translate(0, 30)">
       <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
-      <text x="16" class="lang">HTML 12.43%</text>
+      <text x="16" class="lang">HTML 8.66%</text>
     </g>
     <g transform="translate(210, 30)">
       <circle cx="5" cy="-4" r="5" fill="#ff5a03"/>
-      <text x="16" class="lang">Astro 5.69%</text>
+      <text x="16" class="lang">Astro 3.94%</text>
     </g>
     <g transform="translate(0, 60)">
       <circle cx="5" cy="-4" r="5" fill="#89e051"/>
-      <text x="16" class="lang">Shell 4.62%</text>
+      <text x="16" class="lang">Shell 3.20%</text>
     </g>
     <g transform="translate(210, 60)">
       <circle cx="5" cy="-4" r="5" fill="#663399"/>
-      <text x="16" class="lang">CSS 2.31%</text>
+      <text x="16" class="lang">CSS 1.60%</text>
     </g>
   </g>
 </svg>
